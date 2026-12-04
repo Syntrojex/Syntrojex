@@ -2,7 +2,7 @@ name: Update profile cards
 
 on:
   schedule:
-    - cron: "17 */6 * * *"      # every 6 hours at :17 UTC (off-peak minute, not :00 which GitHub often delays/skips)
+    - cron: "23 3,18 * * *"     # twice a day: 03:23 UTC (8:23 AM PKT) and 18:23 UTC (11:23 PM PKT)
   workflow_dispatch:            # manual "Run workflow" button
   push:
     branches: [main]
