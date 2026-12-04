@@ -2,14 +2,20 @@ name: Update profile cards
 
 on:
   schedule:
-    - cron: "0 */6 * * *"      # every 6 hours (UTC)
+    - cron: "17 */6 * * *"      # every 6 hours at :17 UTC (off-peak minute, not :00 which GitHub often delays/skips)
   workflow_dispatch:            # manual "Run workflow" button
   push:
     branches: [main]
-    paths: ["scripts/generate_cards.py"]
+    paths:
+      - "scripts/generate_cards.py"
+      - ".github/workflows/update-cards.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-cards
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -34,7 +40,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/github-streak.svg
-          git diff --staged --quiet || (git commit -m "chore: update streak card" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update streak card"
+            # if you pushed in the meantime, rebase on top of it instead of failing
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break || sleep 5
+            done
+          fi
 
       # GitHub pauses scheduled workflows after 60 days without repo activity.
       # If the last commit is older than 45 days, add an empty commit to keep it alive.
