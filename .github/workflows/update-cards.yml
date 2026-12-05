@@ -2,8 +2,12 @@ name: Update profile cards
 
 on:
   schedule:
-    - cron: "23 3,18 * * *"     # twice a day: 03:23 UTC (8:23 AM PKT) and 18:23 UTC (11:23 PM PKT)
-  workflow_dispatch:            # manual "Run workflow" button
+    # Twice a day (08:23 and 23:23 Pakistan time), each with a backup attempt 30 min later.
+    # GitHub sometimes drops scheduled runs; the backup attempt covers that.
+    # If the card is already up to date, the extra run changes nothing and makes no commit.
+    - cron: "23 3,18 * * *"
+    - cron: "53 3,18 * * *"
+  workflow_dispatch:            # manual "Run workflow" button + external trigger (cron-job.org) use this
   push:
     branches: [main]
     paths:
@@ -20,6 +24,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,16 +40,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: Syntrojex
 
-      - name: Commit changes
+      - name: Commit changes (only if the card changed)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/github-streak.svg
-          if ! git diff --staged --quiet; then
+          if git diff --staged --quiet; then
+            echo "Card already up to date - nothing to commit."
+          else
             git commit -m "chore: update streak card"
-            # if you pushed in the meantime, rebase on top of it instead of failing
             for i in 1 2 3; do
-              git pull --rebase origin main && git push && break || sleep 5
+              git pull --rebase --autostash origin main && git push && break || sleep 5
             done
           fi
 
@@ -55,5 +61,6 @@ jobs:
           last=$(git log -1 --format=%ct)
           now=$(date +%s)
           if [ $((now - last)) -gt $((45 * 86400)) ]; then
-            git commit --allow-empty -m "chore: keep scheduled workflow alive" && git push
+            git commit --allow-empty -m "chore: keep scheduled workflow alive"
+            git pull --rebase --autostash origin main && git push
           fi
