@@ -38,7 +38,11 @@
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48"/><br/><sub>Flutter</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=dart&theme=dark" width="48"/><br/><sub>Dart</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48"/><br/><sub>C++</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48"/><br/><sub>TypeScript</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48"/><br/><sub>JavaScript</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48"/><br/><sub>Rust</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48"/><br/><sub>HTML5</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48"/><br/><sub>CSS</sub></td>
 <td align="center" width="90"><img src="https://img.shields.io/badge/-6E4C13?style=flat-square&logo=assemblyscript&logoColor=white" width="48"/><br/><sub>Assembly</sub></td>
 </tr>
 </table>
@@ -60,7 +64,6 @@
 </table>
 
 </div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0095ad,50:00eaff,100:0095ad&height=3&section=header" width="100%"/>
 
 ## 🚀 Featured Projects
