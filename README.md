@@ -102,12 +102,6 @@
 
 </div>
 
-<div align="center">
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Syntrojex&color=16213E&style=for-the-badge&label=PROFILE%20VIEWS)](https://github.com/Syntrojex)
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0095ad,50:00eaff,100:0095ad&height=3&section=header" width="100%"/>
 
 ## 🔗 Find Me
