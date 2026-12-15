@@ -27,6 +27,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0095ad,50:00eaff,100:0095ad&height=3&section=header" width="100%"/>
 
+
 ## ⚡ Tech Stack
 
 <div align="center">
@@ -37,13 +38,12 @@
 <tr>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48"/><br/><sub>Flutter</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=dart&theme=dark" width="48"/><br/><sub>Dart</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48"/><br/><sub>C#</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48"/><br/><sub>.NET</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48"/><br/><sub>C++</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48"/><br/><sub>Rust</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48"/><br/><sub>TypeScript</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48"/><br/><sub>JavaScript</sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48"/><br/><sub>Rust</sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48"/><br/><sub>HTML5</sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48"/><br/><sub>CSS</sub></td>
-<td align="center" width="90"><img src="https://img.shields.io/badge/-6E4C13?style=flat-square&logo=assemblyscript&logoColor=white" width="48"/><br/><sub>Assembly</sub></td>
 </tr>
 </table>
 
@@ -55,6 +55,7 @@
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48"/><br/><sub>Supabase</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=npm&theme=dark" width="48"/><br/><sub>npm</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48"/><br/><sub>Docker</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="48"/><br/><sub>Kubernetes</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48"/><br/><sub>GitHub</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48"/><br/><sub>Android Studio</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48"/><br/><sub>VS Code</sub></td>
@@ -64,6 +65,7 @@
 </table>
 
 </div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0095ad,50:00eaff,100:0095ad&height=3&section=header" width="100%"/>
 
 ## 🚀 Featured Projects
