@@ -15,13 +15,13 @@
   "education": "BS Software Engineering @ FAST-NU, Lahore",
   "currently_focusing_on": "Core Architecture, DSA & Developer Utilities",
   "focus": "Building scalable cross-platform systems & high-throughput tooling",
-  "stack": ["Dart", "Flutter", "C++", "TypeScript"],
+  "stack": ["Dart", "Flutter", "C++", "C#"],
   "status": "🟢 Open to high-signal collaboration & technical systems projects"
 }
 ```
 
-- 🎓 Pursuing BS Software Engineering at FAST National University, Lahore (aka Syntrojex)
-- ⚙️ Bridging product execution with low-level logic — Dart/Flutter cross-platform apps + C++ & TypeScript systems
+- 🎓 Pursuing BS Software Engineering at FAST National University, Lahore
+- ⚙️ Bridging product execution with low-level logic — Dart/Flutter cross-platform apps + C++ & C# systems
 - 🚀 Building production-ready software, core algorithm architectures, and automated developer tooling
 - 📐 Focused on clean code, scalable design patterns, and maintainable systems
 
