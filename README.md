@@ -15,7 +15,7 @@
   "education": "BS Software Engineering @ FAST-NU, Lahore",
   "currently_focusing_on": "Core Architecture, DSA & Developer Utilities",
   "focus": "Building scalable cross-platform systems & high-throughput tooling",
-  "stack": ["Dart", "Flutter", "C++", "C#"],
+  "stack": ["Dart", "Flutter", "C++"],
   "status": "🟢 Open to high-signal collaboration & technical systems projects"
 }
 ```
@@ -38,8 +38,6 @@
 <tr>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48"/><br/><sub>Flutter</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=dart&theme=dark" width="48"/><br/><sub>Dart</sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48"/><br/><sub>C#</sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48"/><br/><sub>.NET</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48"/><br/><sub>C++</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48"/><br/><sub>Rust</sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48"/><br/><sub>TypeScript</sub></td>
