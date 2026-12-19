@@ -6,24 +6,27 @@
 
 ## 🧑‍💻 Who’s Behind Syntrojex?
 
-I'm **Muhammad Mustafa Amir**, known as **Syntrojex** — a Software Engineer focused on turning complex ideas into practical, well-engineered software.
+```json
+{
+  "name": "Muhammad Mustafa Amir",
+  "alias": "Syntrojex",
+  "roles": ["Software Engineer", "Systems Developer", "Cross-Platform Engineer"],
+  "education": "BS Software Engineering @ FAST-NU, Lahore",
+  "currently_focusing_on": "Core Architecture, DSA & Developer Utilities",
+  "focus": "Building scalable cross-platform systems & high-throughput tooling",
+  "stack": ["Dart", "Flutter", "C++"],
+  "status": "🟢 Open to high-signal collaboration & technical systems projects"
+}
+```
 
-Currently pursuing **BS Software Engineering at FAST-NU, Lahore**, with a strong interest in the intersection of software architecture, systems engineering, and cross-platform development.
+- 🎓 Pursuing BS Software Engineering at FAST National University, Lahore
+- ⚙️ Bridging product execution with low-level logic=
+- 🚀 Building production-ready software, core algorithm architectures, and automated developer tooling
+- 📐 Focused on clean code, scalable design patterns, and maintainable systems
 
-My work revolves around three things:
-
-- **Engineering:** Understanding systems from their underlying logic to their final implementation.
-- **Building:** Developing cross-platform applications, developer tools, and automation utilities.
-- **Exploring:** Diving deeper into algorithms, architecture, performance, and scalable software design.
-
-I believe good software isn't just about making things work — it's about understanding why they work, how they scale, and how they can work better.
-
-**Currently exploring the engineering behind better software.**
-
-🟢 Open to meaningful collaborations and challenging technical projects.
+yarye meri reamd ekaabhotu blcok aik dam naya cocnept ka bana de
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0095ad,50:00eaff,100:0095ad&height=3&section=header" width="100%"/>
-
 
 ## ⚡ Tech Stack
 
