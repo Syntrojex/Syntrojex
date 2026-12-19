@@ -20,7 +20,7 @@
 ```
 
 - 🎓 Pursuing BS Software Engineering at FAST National University, Lahore
-- ⚙️ Bridging product execution with low-level logic=
+- ⚙️ Bridging product execution with low-level logic
 - 🚀 Building production-ready software, core algorithm architectures, and automated developer tooling
 - 📐 Focused on clean code, scalable design patterns, and maintainable systems
 
