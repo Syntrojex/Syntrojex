@@ -24,8 +24,6 @@
 - 🚀 Building production-ready software, core algorithm architectures, and automated developer tooling
 - 📐 Focused on clean code, scalable design patterns, and maintainable systems
 
-yarye meri reamd ekaabhotu blcok aik dam naya cocnept ka bana de
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0095ad,50:00eaff,100:0095ad&height=3&section=header" width="100%"/>
 
 ## ⚡ Tech Stack
